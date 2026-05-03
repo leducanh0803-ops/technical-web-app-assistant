@@ -1,0 +1,9 @@
+# EasyOCR replaces PaddleOCR — works on Python 3.13 + Windows CPU.
+# PaddleOCR 2.x requires Python <=3.12; PaddleOCR 3.x has a broken
+# oneDNN static runner on Windows that cannot be disabled.
+easyocr>=1.7.0
+pymupdf>=1.24.0
+openai>=1.30.0
+streamlit>=1.35.0
+Pillow>=10.0.0
+numpy>=1.26.0
