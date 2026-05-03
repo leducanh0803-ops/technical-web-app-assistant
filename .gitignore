@@ -5,3 +5,4 @@ __pycache__/
 *.pkl
 *.egg-info/
 .venv/
+.idea/
